@@ -1,8 +1,8 @@
 The following is the order in which the code in the workspaces should be build using catkin_make: 
-`drivers_ws`
-`orbo_ws`
-`orbo_simulation_ws`
-`vrep_ros_interface_ws`
+* `drivers_ws`
+* `orbo_ws`
+* `orbo_simulation_ws`
+* `vrep_ros_interface_ws`
 
 Then use `source source_all.bash` in order to source all of the workspaces.
 
