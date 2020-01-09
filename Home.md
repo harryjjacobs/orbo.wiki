@@ -1,4 +1,3 @@
-# orbo
 ROCO318 (Mobile and Humanoid Robotics) Coursework
 
 [V-REP](http://www.coppeliarobotics.com/downloads) is required for this project.
