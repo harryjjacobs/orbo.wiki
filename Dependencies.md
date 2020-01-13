@@ -1,1 +1,1 @@
-[V-REP](http://www.coppeliarobotics.com/downloads) is required for this project.
+[V-REP](http://www.coppeliarobotics.com/downloads) is required for this project (tested with V3.6.2)
