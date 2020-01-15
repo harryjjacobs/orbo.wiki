@@ -1,7 +1,7 @@
 ROCO318 (Mobile and Humanoid Robotics) Coursework
 
 # Installation
-[Prerequisites](Dependencies)
+[Prerequisites](Prerequisites)
 
 [How to install](Installation)
 
