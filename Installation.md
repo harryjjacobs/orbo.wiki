@@ -1,4 +1,6 @@
-The following is the order in which the code in the workspaces should be built using catkin_make: 
+Clone the repository using `git clone https://github.com/harryjjacobs/orbo.git`
+
+The following is the order in which the code in the workspaces should be built using `catkin_make`: 
 * `drivers_ws`
 * `orbo_ws`
 * `orbo_simulation_ws`
